@@ -1,6 +1,6 @@
 #include <Arduino.h>
 byte led = 18;
-bool stateUp;
+bool stateUp = true;
 int brightness = 0;
 void setup() {
     Serial.begin(115200);
@@ -8,13 +8,18 @@ void setup() {
 }
 
 void loop() {
-    if (brightness==0) stateUp = true;
-    if (brightness==225) stateUp = false;
-    
-    if (stateUp==true) brightness++;
-    if (stateUp==false) brightness--;
-    
-    analogWrite(led, brightness==0 ? 0 : brightness);
-    Serial.println(brightness);
-    delay(150);
+    while (stateUp) {
+        analogWrite(led, brightness);
+        brightness+=5;
+        Serial.println(brightness);
+        if (brightness==225){stateUp = false; break;};
+        delay(5);
+    }
+    while (stateUp==false) {
+        analogWrite(led, brightness);
+        brightness-=5;
+        Serial.println(brightness);
+        if (brightness==0){stateUp = true; break;};
+        delay(5);
+    }
 }
