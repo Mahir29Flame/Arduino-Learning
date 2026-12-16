@@ -9,7 +9,7 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/2",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_libc/platform_include",
@@ -445,7 +445,7 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/2",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_libc/platform_include",
