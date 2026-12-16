@@ -10,11 +10,11 @@ void setup() {
 void loop() {
     if (brightness==0) stateUp = true;
     if (brightness==225) stateUp = false;
-
+    
     if (stateUp==true) brightness++;
     if (stateUp==false) brightness--;
-
-    analogWrite(led, brightness);
+    
+    analogWrite(led, brightness==0 ? 0 : brightness);
     Serial.println(brightness);
-    delay(15);
+    delay(150);
 }
