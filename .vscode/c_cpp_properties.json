@@ -9,7 +9,7 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/7.WiFiStation",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/8.WiFiConnect",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/Network/src",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/ESP32Servo/src",
@@ -446,7 +446,7 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/7.WiFiStation",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/8.WiFiConnect",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/Network/src",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/ESP32Servo/src",
