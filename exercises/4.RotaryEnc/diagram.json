@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "author": "Nahiyan Zarif Mahir",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "encoder1", "top": 88.1, "left": -183.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "encoder1:GND", "esp:GND.1", "black", [ "h0" ] ],
+    [ "encoder1:VCC", "esp:5V", "red", [ "h0" ] ],
+    [ "encoder1:CLK", "esp:19", "green", [ "h0" ] ],
+    [ "encoder1:DT", "esp:18", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
