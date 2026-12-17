@@ -9,7 +9,8 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/4.RotaryEnc/src",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/5.Servo/src",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/ESP32Servo/src",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_libc/platform_include",
@@ -445,7 +446,8 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/4.RotaryEnc/src",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/5.Servo/src",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/ESP32Servo/src",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/cores/esp32",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/dio_qspi/include",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32-esp32-libs/include/esp_libc/platform_include",
