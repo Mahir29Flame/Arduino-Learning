@@ -9,7 +9,7 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/9.HTTPReq",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/10.HTTPPost",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/HTTPClient/src",
                 "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/NetworkClientSecure/src",
@@ -446,7 +446,7 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/9.HTTPReq",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/10.HTTPPost",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/HTTPClient/src",
                     "C:/Users/Asus/.platformio/packages/framework-arduinoespressif32/libraries/NetworkClientSecure/src",
