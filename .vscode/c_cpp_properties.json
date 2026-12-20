@@ -9,7 +9,7 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/12.Display_OLED",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/13.Display_OLED_Img",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit SSD1306",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit GFX Library/src",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit BusIO",
@@ -454,7 +454,7 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/12.Display_OLED",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/13.Display_OLED_Img",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit SSD1306",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit GFX Library/src",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit BusIO",
