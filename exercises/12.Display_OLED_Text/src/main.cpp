@@ -2,6 +2,7 @@
 #include <Wire.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
+#include <Fonts/FreeSans9pt7b.h>
 
 constexpr byte OLED_Width = 128;
 constexpr byte OLED_Height = 64;
@@ -24,8 +25,10 @@ void setup(){
         while (true) {}
     }
     OLED.clearDisplay();
-    OLED.setTextSize(2);
+    OLED.setFont(&FreeSans9pt7b);
+    OLED.setTextSize(1);
     OLED.setTextColor(SSD1306_WHITE);
+    OLED.setCursor(12,25);
     OLED.print("Hello World!");
     
     OLED.display();
