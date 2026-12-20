@@ -1,7 +1,7 @@
 #include <Arduino.h>
 #include <Adafruit_ILI9341.h>
 #include <Adafruit_GFX.h>
-// #include <SPI.h>
+#include <SPI.h>
 
 const byte TFT_DC = 14;
 const byte TFT_CS = 5;

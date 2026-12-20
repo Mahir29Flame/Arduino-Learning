@@ -9,7 +9,7 @@
             "name": "PlatformIO",
             "includePath": [
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/11.Display",
+                "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/11.Display_TFT",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit ILI9341",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit GFX Library/src",
                 "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit BusIO",
@@ -453,7 +453,7 @@
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/include",
-                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/11.Display",
+                    "C:/Users/Asus/Documents/Programming/Arduino/Training/exercises/11.Display_TFT",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit ILI9341",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit GFX Library/src",
                     "C:/Users/Asus/Documents/Programming/Arduino/Training/.pio/libdeps/esp32dev/Adafruit BusIO",
