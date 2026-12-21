@@ -29,6 +29,8 @@ void setup(){
 
     String username = cookedUserdata["username"];
 
+    Serial.println(username);
+
     rawUserData.close();
 }
 
