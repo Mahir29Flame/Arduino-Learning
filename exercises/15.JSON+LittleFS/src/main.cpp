@@ -27,9 +27,31 @@ void setup(){
         return;
     }
 
-    String username = cookedUserdata["username"];
+    String username = cookedUserdata["user"]["username"];
+    String fullName = cookedUserdata["user"]["full name"];
+    String nationality = cookedUserdata["user"]["nationality"];
+    String email = cookedUserdata["user"]["email"];
+    String gender = cookedUserdata["user"]["gender"];
+    auto schoolSections = cookedUserdata["user"]["school"].as<JsonObject>();
 
+    // for (JsonPair section : schoolSections){
+    //     if (section.value().is<JsonArray>()){
+            
+    // }
+
+    
+
+
+    Serial.print("Username: ");
     Serial.println(username);
+    Serial.print("Full Name: ");
+    Serial.println(fullName);
+    Serial.print("Gender: ");
+    Serial.println(gender);
+    Serial.print("Nationality: ");
+    Serial.println(nationality);
+    Serial.print("Email: ");
+    Serial.println(email);
 
     rawUserData.close();
 }
