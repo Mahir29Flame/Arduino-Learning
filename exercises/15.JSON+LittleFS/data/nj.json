@@ -1,0 +1,31 @@
+{
+    "user":
+    {
+        "username": "NJ29",
+        "full name": "Nahiyan Jarif Mahir",
+        "email": "nj29programs@gmail.com",
+        "nationality": "Bangladeshi",
+        "job": "Student",
+        "gender": "Male",
+        "DoB": "N/A",
+        "address": "N/A",
+        "phone": "+880 1676767667",
+        "school": 
+        {
+            "kindergarden": "Armed Police Battalion School & College",
+            "primary": 
+            [
+                "Armed Police Battalion School & College", 
+                "Bogra Zila School"
+            ],
+            "secondary": "Bogra Zilla School"
+        },
+        "social":
+        {
+            "github": "https://github.com/Mahir29Flame",
+            "facebook": "N/A",
+            "linkedin": "https://www.linkedin.com/in/njm29",
+            "discord": "mahirbzs29"
+        } 
+    }
+}
